@@ -90,7 +90,7 @@ Fireproof recorded the highest profitability value despite not being the highest
 - Monitor multiple performance indicators rather than relying solely on revenue.
 
 ## Project Files
-- [Tableau Packaged Workbook](Hollywood_Movie_Analysis.twbx)
+-  [Tableau Packaged Workbook](Hollywood-Movie-Analysis.twbx)
 - [Professional Analysis Report](Hollywood_Movie_Analysis_Report.docx)
 
 ## Limitations
